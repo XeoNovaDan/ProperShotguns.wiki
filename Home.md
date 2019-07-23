@@ -44,7 +44,7 @@ The following XML can be used as a template for patching shotguns, which you wou
 </Patch>
 ```
 
-Alternatively, if you want to patch another mod to use Proper Shotguns' functionality, you can use this XML as a template, replacing ``Super Duper Shotguns``, ``SuperDuperShotgunProjectile`` and ``TheSuperestShotgun`` with the mod's name and appropriate defNames respectively:
+Alternatively, if you want to patch another mod to use Proper Shotguns' functionality, you can use this XML as a template, replacing ``Super Duper Shotguns``, ``SuperDuperShotgunProjectile`` and ``TheSuperestShotgun`` with the mod's name (as defined in its ``About.xml`` file) and appropriate defNames respectively:
 ```xml
 <Patch>
 
