@@ -1,4 +1,4 @@
-**Making weapons work with Proper Shotguns:**
+**Making weapons work with Proper Shotguns:**  
 If you want to make shotguns from your mod behave like the pump and chain shotgun when Proper Shotguns is active, you'll naturally need to make a patch so that Proper Shotguns' functionality is used. In order to do this, you will need to take advantage of ``ProperShotguns.ShotgunExtension`` and ``ProperShotguns.Verb_ShootShotgun``.
 
 The following XML can be used as a template for patching shotguns, which you would of course put in your mod's 'Patches' folder and replace all occurrences of ``YourShotgunProjectile`` and ``YourShotgun`` with the appropriate defNames:
