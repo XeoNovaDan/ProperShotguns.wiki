@@ -61,6 +61,7 @@ Alternatively, if you want to patch another mod to use Proper Shotguns' function
                 <success>Always</success>
                 <operations>
                     <!-- Defines how many total pellets are launched for the shotgun's projectile -->
+                    <!-- You also don't need to change damage amount; the mod will take care of that automatically -->
                     <li Class="PatchOperationAddModExtension">
                         <xpath>/Defs/ThingDef[defName="SuperDuperShotgunProjectile"]</xpath>
                         <value>
