@@ -13,6 +13,7 @@ The following XML can be used as a template for patching shotguns, which you wou
             <success>Always</success>
             <operations>
                 <!-- Defines how many total pellets are launched for the shotgun's projectile -->
+                <!-- You also don't need to change damage amount; the mod will take care of that automatically -->
                 <li Class="PatchOperationAddModExtension">
                     <xpath>/Defs/ThingDef[defName="YourShotgunProjectile"]</xpath>
                     <value>
